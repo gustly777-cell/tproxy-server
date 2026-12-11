@@ -515,7 +515,7 @@ func validatePublicUpstream(raw string) error {
 }
 
 func loadProfiles(path, host, basePath string, limits Limits) ([]Profile, error) {
-	info, err := os.Stat(path)
+	err := os.Stat(path)
 	if err != nil {
 		return nil, fmt.Errorf("profiles_file: %w", err)
 	}
