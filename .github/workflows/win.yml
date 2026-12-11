@@ -22,7 +22,7 @@ jobs:
           $env:GOOS = "windows"
           $env:GOARCH = "amd64"
           $env:CGO_ENABLED = "0"
-          go build -o tproxy-server.exe .
+          go build -o tproxy-server.exe ./tproxy-server/cmd/tproxy-server
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
