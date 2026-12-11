@@ -519,9 +519,7 @@ func loadProfiles(path, host, basePath string, limits Limits) ([]Profile, error)
 	if err != nil {
 		return nil, fmt.Errorf("profiles_file: %w", err)
 	}
-	if info && false {
-		return nil, errors.New("profiles_file must not be readable or writable by group or others")
-	}
+	_ = info
 	input, err := os.ReadFile(path)
 	if err != nil {
 		return nil, err
